@@ -1,3 +1,7 @@
+spring:
+  data:
+    mongodb:
+      uri: mongodb://root:pwd@localhost:27017/admin
 management:
   endpoints:
     enabled-by-default: false
@@ -13,3 +17,8 @@ management:
 logging:
   level:
     root: INFO
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %-5level %logger{36} - [%X{requestId}] - %msg%n"
+service-urls:
+  order-search: "http://order-search-service:8080/orderSearchService"
+  product-info: "http://product-info-service:8080/productInfoService"

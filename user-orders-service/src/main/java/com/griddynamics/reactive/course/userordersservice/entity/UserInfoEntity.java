@@ -1,15 +1,15 @@
 package com.griddynamics.reactive.course.userordersservice.entity;
 
+import lombok.AllArgsConstructor;
 import lombok.Data;
 import org.springframework.data.annotation.Id;
 import org.springframework.data.mongodb.core.mapping.Document;
-import org.springframework.data.mongodb.core.mapping.Field;
 
 @Data
+@AllArgsConstructor
 @Document(collection = "users")
-public class UserEntity {
+public class UserInfoEntity {
     @Id
-    @Field("_id")
     private String id;
 
     private String name;
